@@ -12,7 +12,6 @@
 \details{This function is utilised internally by \code{\link{pintsc}} and \code{\link{pintsc.boot}} to estimate the phenotypic integration index from partial correlations. Rows containing missing values are removed.}
 \value{A matrix with the pairwise partial correlation between traits.}
 \author{R. Torices, A.J. Muñoz-Pajares}
-\seealso{\code{\link{pcor}}, \code{\link{pcor.test}}}
 \examples{
 # Dataset from Torices & Méndez (2014)
 # This data set represents the dry mass (in grams) of inflorescence components of the sunflower
